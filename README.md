@@ -168,4 +168,4 @@ If the forecast helps a single pharmacy avoid a stockout on a critical medicatio
 
 ---
 
-*Built by AI Engineer & pharmacy student*
+*Built by BS Computer Science and Data analytics*
