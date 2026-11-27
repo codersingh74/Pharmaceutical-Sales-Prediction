@@ -1,4 +1,4 @@
-# 💊 PharmaCast
+# 💊 Pharmaceutical-Sales-Prediction
 
 ### Predicting Demand. Protecting Patients. Optimising Inventory.
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
